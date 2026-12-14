@@ -33,9 +33,15 @@ social-linkedin: kittylyst
         {/if}
 
         {#for s in cdi:illustrations.sections}
-        <section id="{s.id}" class="mb-12 scroll-mt-6">
-            <h3 class="text-xl font-bold text-gray-800 lg:text-2xl dark:text-white">{s.title}</h3>
-            <p class="mt-2 max-w-screen-md text-gray-500 dark:text-gray-300">
+        <details id="{s.id}" open class="group mb-12 scroll-mt-6">
+            <summary class="flex cursor-pointer list-none items-center gap-3 border-b pb-2 [&::-webkit-details-marker]:hidden">
+                <svg class="h-5 w-5 shrink-0 text-gray-500 transition-transform group-open:rotate-90 dark:text-gray-300" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                    <path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd" />
+                </svg>
+                <h3 class="text-xl font-bold text-gray-800 lg:text-2xl dark:text-white">{s.title}</h3>
+                <span class="ml-auto text-sm text-gray-500 dark:text-gray-300">{s.images.size} illustrations</span>
+            </summary>
+            <p class="mt-4 max-w-screen-md text-gray-500 dark:text-gray-300">
                 {s.blurb}
                 {#if s.link??}
                 <a href="{s.link}" target="_blank" rel="noopener" class="font-semibold underline">About the book</a>
@@ -53,7 +59,26 @@ social-linkedin: kittylyst
                 </figure>
                 {/for}
             </div>
-        </section>
+        </details>
         {/for}
     </div>
 </div>
+
+<script>
+    // Open a collapsed section when it is the target of the URL hash or a nav link
+    function openSection(id) {
+        const el = id ? document.getElementById(id) : null;
+        if (el && el.tagName === 'DETAILS') {
+            el.open = true;
+        }
+    }
+    window.addEventListener('hashchange', () => {
+        openSection(location.hash.slice(1));
+    });
+    document.querySelectorAll('nav[aria-label="Illustration sections"] a').forEach((a) => {
+        a.addEventListener('click', () => {
+            openSection(a.getAttribute('href').slice(1));
+        });
+    });
+    openSection(location.hash.slice(1));
+</script>

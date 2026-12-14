@@ -36,3 +36,26 @@ sections:
         caption: "Figure 17.4 – Virtual method tables in HotSpot: klassOpp layouts for Object, Pet, Cat and Bear, showing inherited and overridden methods."
       - file: ch18_f03_Evans.png
         caption: "Figure 18.3 – An array of arrays on the heap: the outer array holds references to three separate arrays of doubles."
+
+  - id: optimizing
+    title: "Optimizing Cloud Native Java, 2nd Edition"
+    blurb: "Diagrams on JVM internals, performance testing, observability and concurrency, from my book published by O'Reilly."
+    link: https://www.amazon.com/Optimizing-Cloud-Native-Java-Application/dp/1098149343   # optional
+    dir: /images/illustrations/optimizing/
+    images:
+      - file: ocj2_0302.png
+        caption: "Figure 3.2 – A mnemonic for the order of the parts of a class file (Magic, Version, Constant pool, Access flags, This, Super, Interfaces, Fields, Methods, Attributes): \"My Very Cute Animal Turns Savage In Full Moon Areas\"."
+      - file: ocj2_0403.png
+        caption: "Figure 4.3 – The layout of an Integer holding 42 in a 32-bit heap, a 64-bit heap and with compressed oops, showing the mark and klass words in the object header."
+      - file: ocj2_0707.png
+        caption: "Figure 7.7 – How System.currentTimeMillis() reaches the operating system: from Java to the C function JVM_CurrentTimeMillis, then the C++ OS::javaTimeMillis, then platform-specific code."
+      - file: ocj2_1010.png
+        caption: "Figure 10.10 – An observability pipeline: a Java agent feeds the OpenTelemetry Collector, then an ingest pipeline, a datastore and microservices, ending in a backend such as Jaeger."
+      - file: ocj2_1107.png
+        caption: "Figure 11.7 – Inside the OpenTelemetry Collector: receivers (OTLP, Prometheus), trace and metrics processors (batch, attributes), extensions, and exporters to Jaeger, OTLP and Prometheus."
+      - file: ocj2_1303.png
+        caption: "Figure 13.3 – Amdahl's Law: with a serial portion S of total time T, running the rest on N = 1, 2, 3 and 4 processors gives T(N) = S + ((T-S) / N)."
+      - file: ocj2_1308.png
+        caption: "Figure 13.8 – The Thread class hierarchy with virtual threads: BaseVirtualThread is sealed, and its only permitted subclass, VirtualThread, is final."
+      - file: ocj2_1401.png
+        caption: "Figure 14.1 – The Raft consensus states: a server starts as a Follower, becomes a Candidate when it times out, and becomes Leader on receiving votes from a majority of servers."
