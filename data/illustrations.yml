@@ -1,0 +1,38 @@
+# Data for the /illustrations page (content/illustrations.html).
+#
+# To add a new book or topic:
+#   1. Put the images in public/images/illustrations/<dir>/
+#   2. Append a block to "sections" below.
+# The page and its navigation are generated from this file.
+
+illustrator:
+  name: "Anna Evans"
+  url: ""   # to be added
+
+sections:
+  - id: well-grounded
+    title: "The Well-Grounded Java Developer, 2nd Edition"
+    blurb: "Diagrams for chapters on the JVM, concurrency, containers and polyglot programming, from my book published by Manning."
+    link: https://www.manning.com/books/the-well-grounded-java-developer-second-edition   # optional
+    dir: /images/illustrations/well-grounded/
+    images:
+      - file: ch04_f01_Evans.png
+        caption: "Figure 4.1 – The class loading process: a .class file is read from disk, then linked (verification, preparation, resolution, initialization) to produce a live type."
+      - file: ch04_f04_Evans.png
+        caption: "Figure 4.4 – Executing iconst_1, iconst_2 and iadd, showing how each bytecode changes the evaluation stack."
+      - file: ch05_f03_Evans.png
+        caption: "Figure 5.3 – Deadlock: Thread A and Thread B each hold one lock and need the other's to progress."
+      - file: ch05_f08_Evans.png
+        caption: "Figure 5.8 – The Java Memory Model's Synchronizes-With relationship: a volatile write in Thread A is visible to a later read in Thread B."
+      - file: ch06_f09_Evans.png
+        caption: "Figure 6.9 – Asynchronous file reading: the main thread gets a Future and does other work while an I/O thread reads the data."
+      - file: ch12_f12_Evans.png
+        caption: "Figure 12.12 – A Kubernetes cluster: three pods running the same container are exposed through a NodePort service and reached with kubectl port-forward."
+      - file: ch15_f02_Evans.png
+        caption: "Figure 15.2 – Kotlin sequences evaluate lazily: each element passes through the whole chain of map operations before the next element is processed."
+      - file: ch16_f09_Evans.png
+        caption: "Figure 16.9 – The structure of a persistent vector: a tree of nodes whose leaves are arrays of 32 elements, plus a tail."
+      - file: ch17_f04_Evans.png
+        caption: "Figure 17.4 – Virtual method tables in HotSpot: klassOpp layouts for Object, Pet, Cat and Bear, showing inherited and overridden methods."
+      - file: ch18_f03_Evans.png
+        caption: "Figure 18.3 – An array of arrays on the heap: the outer array holds references to three separate arrays of doubles."
