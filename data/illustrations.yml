@@ -59,3 +59,32 @@ sections:
         caption: "Figure 13.8 – The Thread class hierarchy with virtual threads: BaseVirtualThread is sealed, and its only permitted subclass, VirtualThread, is final."
       - file: ocj2_1401.png
         caption: "Figure 14.1 – The Raft consensus states: a server starts as a Follower, becomes a Candidate when it times out, and becomes Leader on receiving votes from a majority of servers."
+
+  - id: evolution
+    title: "The Evolution of Java"
+    blurb: "Duke's journey from primordial blob to astronaut, created for my \"Evolution of Java\" talk."
+    dir: /images/illustrations/evolution/
+    images:
+      - file: DukeEvolution_v2-EV-blob.png
+        caption: "Evolution – The primordial blob: Duke's earliest form, with the red nose already in place."
+      - file: DukeEvolution_v2-EV-fish.png
+        caption: "Evolution – The fish: Duke takes to the water."
+      - file: DukeEvolution_v2-EV-rat.png
+        caption: "Evolution – The rat: a small, whiskered scurrier."
+      - file: DukeEvolution_v2-EV-monkey.png
+        caption: "Evolution – The monkey: Duke swings from the trees, tail curled."
+      - file: DukeEvolution_v2-EV-Duke.png
+        caption: "Evolution – Duke: the end of the evolutionary line, standing upright with hands on hips."
+      - file: DukeEvolution_v2-ASC-Caveman.png
+        caption: "Ascent – The caveman: a shaggy Duke armed with a club."
+      - file: DukeEvolution_v2-ASC-Builder.png
+        caption: "Ascent – The builder: Duke with a spanner, a hammer and a tool belt."
+      - file: DukeEvolution_v3-ASC-Roman.png
+        caption: "Ascent – The Roman: Duke as a legionary with plumed helmet, spear and a shield marked VIII."
+      - file: DukeEvolution_v2-ASC-Vitruvian.png
+        caption: "Ascent – Vitruvian Duke: arms and legs outstretched within a circle and a square, after Leonardo da Vinci."
+      - file: DukeEvolution_v2-ASC-Vitruvian-alt.png
+        caption: "Ascent – Vitruvian Duke, alternate crop."
+      - file: DukeEvolution_v3-ASC-Spaceman.png
+        caption: "Ascent – The spaceman: Duke in a space suit and helmet, marked 25, pointing onwards."
+
