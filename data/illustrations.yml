@@ -88,3 +88,25 @@ sections:
       - file: DukeEvolution_v3-ASC-Spaceman.png
         caption: "Ascent – The spaceman: Duke in a space suit and helmet, marked 25, pointing onwards."
 
+  - id: bytecodes
+    title: "Fantastic Bytecodes and How to Interpret Them"
+    blurb: "Illustrations for my talk on JVM bytecode and the interpreter, with a cast of colourful characters."
+    dir: /images/illustrations/bytecodes/
+    images:
+      - file: Box.png
+        caption: "The JVM box: a sealed cardboard box on which \"Transmogrifier\" and \"Time Machine\" have been crossed out and replaced with \"JVM\"."
+      - file: Basic.png
+        caption: "The cast: the top-hatted, waving A character, the bespectacled I character with crossed-out eyes, and a third character in a green hard hat."
+      - file: InsideTheJVM.png
+        caption: "Inside the JVM: a tower of mismatched floors, a haystack with coloured cubes hidden in it, a pond, a grabber claw, and a yellow fridge labelled Method Cache beside an ice-cube tray."
+      - file: Frame1.png
+        caption: "Frames: a hard-hatted character studies a blueprint while a crane lifts a new floor onto a tower, with the haystack and pond of cubes alongside."
+      - file: Invoke.png
+        caption: "Invoke: the A character, in the top hat, takes a box from a shelf while a neat stack of boxes waits by the door."
+      - file: Ldc.png
+        caption: "Ldc: a green, top-hatted character fishes for a cube from a wooden jetty with a rod and hook, beside the haystack and pond, while a stack of boxes waits by the door."
+      - file: Monitor.png
+        caption: "Monitor: two purple, flame-haired characters, one wearing a padlock and the other a key."
+      - file: Return.png
+        caption: "Return: the teal A character, in a miner's helmet and holding a pickaxe, stands beside a tower of floors topped with a puff of smoke, with the haystack and pond of cubes to the right."
+
