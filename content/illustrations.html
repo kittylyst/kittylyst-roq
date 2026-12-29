@@ -33,20 +33,22 @@ social-linkedin: kittylyst
         {/if}
 
         {#for s in cdi:illustrations.sections}
-        <details id="{s.id}" open class="group mb-12 scroll-mt-6">
+        <details id="{s.id}" class="group mb-12 scroll-mt-6">
             <summary class="flex cursor-pointer list-none items-center gap-3 border-b pb-2 [&::-webkit-details-marker]:hidden">
                 <svg class="h-5 w-5 shrink-0 text-gray-500 transition-transform group-open:rotate-90 dark:text-gray-300" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
                     <path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd" />
                 </svg>
-                <h3 class="text-xl font-bold text-gray-800 lg:text-2xl dark:text-white">{s.title}</h3>
-                <span class="ml-auto text-sm text-gray-500 dark:text-gray-300">{s.images.size} illustrations</span>
+                <div class="flex-1 min-w-0">
+                    <h3 class="text-xl font-bold text-gray-800 lg:text-2xl dark:text-white">{s.title}</h3>
+                    <p class="mt-1 max-w-screen-md text-sm text-gray-500 dark:text-gray-300">
+                        {s.blurb}
+                        {#if s.link??}
+                        <a href="{s.link}" target="_blank" rel="noopener" class="font-semibold underline">About the book</a>
+                        {/if}
+                    </p>
+                </div>
+                <span class="ml-4 shrink-0 text-sm text-gray-500 dark:text-gray-300">{s.images.size} illustrations</span>
             </summary>
-            <p class="mt-4 max-w-screen-md text-gray-500 dark:text-gray-300">
-                {s.blurb}
-                {#if s.link??}
-                <a href="{s.link}" target="_blank" rel="noopener" class="font-semibold underline">About the book</a>
-                {/if}
-            </p>
 
             <div class="mt-6 grid grid-cols-1 gap-6 md:gap-8">
                 {#for img in s.images}

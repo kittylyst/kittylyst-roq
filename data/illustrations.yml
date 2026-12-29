@@ -95,18 +95,26 @@ sections:
     images:
       - file: Box.png
         caption: "The JVM box: a sealed cardboard box on which \"Transmogrifier\" and \"Time Machine\" have been crossed out and replaced with \"JVM\"."
+      - file: InsideTheJVM.png
+        caption: "Inside the JVM: a stack of floors (frames), a heaped-up haystack with coloured cubes hidden in it, a (constant) pool, a grabber claw, and a yellow fridge (Method Cache) beside an ice-cube tray."
       - file: Basic.png
         caption: "The cast: the top-hatted, waving A character, the bespectacled I character with crossed-out eyes, and a third character in a green hard hat."
-      - file: InsideTheJVM.png
-        caption: "Inside the JVM: a tower of mismatched floors, a haystack with coloured cubes hidden in it, a pond, a grabber claw, and a yellow fridge labelled Method Cache beside an ice-cube tray."
       - file: Frame1.png
         caption: "Frames: a hard-hatted character studies a blueprint while a crane lifts a new floor onto a tower, with the haystack and pond of cubes alongside."
       - file: Invoke.png
         caption: "Invoke: the A character, in the top hat, takes a box from a shelf while a neat stack of boxes waits by the door."
+      - file: InvokeDynamic.png
+        caption: "InvokeDynamic: a wide, grinning grey mouth with a red button on top and black feet — the invokedynamic character."
       - file: Ldc.png
         caption: "Ldc: a green, top-hatted character fishes for a cube from a wooden jetty with a rod and hook, beside the haystack and pond, while a stack of boxes waits by the door."
+      - file: Verification.png
+        caption: "Verification: a winged eyeball — the verifier character — in flight."
+      - file: Verifier.png
+        caption: "Verifier: the winged eyeball scans a tray of bytecodes with a red laser beam, checking each slot in turn."
       - file: Monitor.png
         caption: "Monitor: two purple, flame-haired characters, one wearing a padlock and the other a key."
       - file: Return.png
         caption: "Return: the teal A character, in a miner's helmet and holding a pickaxe, stands beside a tower of floors topped with a puff of smoke, with the haystack and pond of cubes to the right."
+      - file: Wide.png
+        caption: "Wide: a blue, star-spangled sorcerer conjures a swirling green spiral, sending stars bursting toward the JVM stack-of-floors and haystack, with a blue question-mark cube spinning into the air."
 
