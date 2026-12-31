@@ -100,25 +100,23 @@ sections:
       - file: Box.png
         caption: "The JVM box: a sealed cardboard box on which \"Transmogrifier\" and \"Time Machine\" have been crossed out and replaced with \"JVM\"."
       - file: InsideTheJVM.png
-        caption: "Inside the JVM: a stack of floors (frames), a heaped-up haystack with coloured cubes hidden in it, a (constant) pool, a grabber claw, and a yellow fridge (Method Cache) beside an ice-cube tray."
+        caption: "Inside the JVM: a stack of floors (frames), a heaped up pile of hay with coloured cubes hidden in it, a (constant) pool, a grabber claw, and a yellow fridge (Method Cache) beside an ice-cube tray."
       - file: Basic.png
-        caption: "The cast: the top-hatted, waving A character, the bespectacled I character with crossed-out eyes, and a third character in a green hard hat."
+        caption: "The cast: the top-hatted, waving (load / store) character, the bespectacled arithmetic character with crossed-out (multiply) eyes, and a third character in a green hard hat (invoke / return)."
       - file: Frame1.png
-        caption: "Frames: a hard-hatted character studies a blueprint while a crane lifts a new floor onto a tower, with the haystack and pond of cubes alongside."
+        caption: "Evaluation: the top-hatted character takes a box from a shelf (local variables) to place onto a neat stack of boxes (the evaluation stack)."
       - file: Invoke.png
-        caption: "Invoke: the A character, in the top hat, takes a box from a shelf while a neat stack of boxes waits by the door."
+        caption: "Invoke: a hard-hatted character studies a blueprint while a crane lifts a new floor onto a tower, with the haystack and pond of cubes alongside."
       - file: InvokeDynamic.png
-        caption: "InvokeDynamic: a wide, grinning grey mouth with a red button on top and black feet — the invokedynamic character."
+        caption: "InvokeDynamic: A blue, star-spangled sorcerer conjures a blue question-mark cube spinning into the air, sending it toward the JVM stack-of-floors — referencing this technique's reputation for 'dark magic'."
       - file: Ldc.png
-        caption: "Ldc: a green, top-hatted character fishes for a cube from a wooden jetty with a rod and hook, beside the haystack and pond, while a stack of boxes waits by the door."
+        caption: "Ldc: a green, top-hatted character fishes for a cube from a wooden jetty with a rod and hook, beside the heap of hay and pond, while a stack of boxes waits by the door."
       - file: Verification.png
-        caption: "Verification: a winged eyeball — the verifier character — in flight."
-      - file: Verifier.png
-        caption: "Verifier: the winged eyeball scans a tray of bytecodes with a red laser beam, checking each slot in turn."
+        caption: "Verification: the winged eyeball scans a tray of bytecodes with a red laser beam, checking each slot in turn."
       - file: Monitor.png
         caption: "Monitor: two purple, flame-haired characters, one wearing a padlock and the other a key."
       - file: Return.png
-        caption: "Return: the teal A character, in a miner's helmet and holding a pickaxe, stands beside a tower of floors topped with a puff of smoke, with the haystack and pond of cubes to the right."
+        caption: "Return: the teal hard-hat character, holding a pickaxe, stands beside a tower of floors topped with a puff of smoke, referencing the destruction of the current frame."
       - file: Wide.png
-        caption: "Wide: a blue, star-spangled sorcerer conjures a swirling green spiral, sending stars bursting toward the JVM stack-of-floors and haystack, with a blue question-mark cube spinning into the air."
+        caption: "Wide: a wide, grinning grey mouth with a red button on top and black feet. They are large enough that another character could stand on top of them."
 
