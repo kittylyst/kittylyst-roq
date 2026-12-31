@@ -2,7 +2,7 @@
 #
 # To add a new book or topic:
 #   1. Put the images in public/images/illustrations/<dir>/
-#   2. Append a block to "sections" below.
+#   2. Append a block to "sections" below, including its "copyright" line.
 # The page and its navigation are generated from this file.
 
 illustrator:
@@ -14,6 +14,7 @@ sections:
     title: "The Well-Grounded Java Developer, 2nd Edition"
     blurb: "Diagrams for chapters on the JVM, concurrency, containers and polyglot programming, from my book published by Manning."
     link: https://www.manning.com/books/the-well-grounded-java-developer-second-edition   # optional
+    copyright: "© Anna Evans / Ben Evans. Originally published by Manning Publications."
     dir: /images/illustrations/well-grounded/
     images:
       - file: ch04_f01_Evans.png
@@ -41,6 +42,7 @@ sections:
     title: "Optimizing Cloud Native Java, 2nd Edition"
     blurb: "Diagrams on JVM internals, performance testing, observability and concurrency, from my book published by O'Reilly."
     link: https://www.amazon.com/Optimizing-Cloud-Native-Java-Application/dp/1098149343   # optional
+    copyright: "© Anna Evans / Ben Evans. Originally published by O'Reilly Media."
     dir: /images/illustrations/optimizing/
     images:
       - file: ocj2_0302.png
@@ -63,6 +65,7 @@ sections:
   - id: evolution
     title: "The Evolution of Java"
     blurb: "Duke's journey from primordial blob to astronaut, created for my \"Evolution of Java\" talk."
+    copyright: "© Anna Evans / Ben Evans. Based on the Duke mascot, used under the BSD licence."
     dir: /images/illustrations/evolution/
     images:
       - file: DukeEvolution_v2-EV-blob.png
@@ -91,6 +94,7 @@ sections:
   - id: bytecodes
     title: "Fantastic Bytecodes and How to Interpret Them"
     blurb: "Illustrations for my talk on JVM bytecode and the interpreter, with a cast of colourful characters."
+    copyright: "© Anna Evans / Ben Evans. Licensed under CC BY-NC-SA 4.0."
     dir: /images/illustrations/bytecodes/
     images:
       - file: Box.png

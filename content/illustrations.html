@@ -46,6 +46,9 @@ social-linkedin: kittylyst
                         <a href="{s.link}" target="_blank" rel="noopener" class="font-semibold underline">About the book</a>
                         {/if}
                     </p>
+                    {#if s.copyright??}
+                    <p class="mt-1 text-xs text-gray-500 dark:text-gray-300">{s.copyright}</p>
+                    {/if}
                 </div>
                 <span class="ml-4 shrink-0 text-sm text-gray-500 dark:text-gray-300">{s.images.size} illustrations</span>
             </summary>
